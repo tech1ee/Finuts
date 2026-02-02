@@ -68,7 +68,7 @@ kotlin {
             implementation("br.com.devsrsouza.compose.icons:tabler-icons:1.1.1")
 
             // Charts (KoalaPlot - Compose Multiplatform charting library)
-            implementation("io.github.koalaplot:koalaplot-core:0.10.4")
+            implementation("io.github.koalaplot:koalaplot-core:0.11.0")
 
             // File Picker
             implementation(libs.filekit.core)
